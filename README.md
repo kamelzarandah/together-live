@@ -4,7 +4,7 @@ Play RimWorld Together side by side: visit each other live, go on missions, call
 
 <a href="https://github.com/kamelzarandah/together-live/releases/latest/download/TogetherLive.zip"><img src="download.svg" width="360" alt="Download the mod (zip)"></a>
 
-**This is a test version (0.6.2). What is new in it has not been tried in the game yet. Expect bugs, and copy your Saves folder before you use it:**
+**This is a test version (0.6.4). What is new in it has not been tried in the game yet. Expect bugs, and copy your Saves folder before you use it:**
 `%USERPROFILE%\AppData\LocalLow\Ludeon Studios\RimWorld by Ludeon Studios\Saves`
 
 ## Install
@@ -47,6 +47,10 @@ Everything is behind the **Together** button at the bottom.
 | Ask a friend for things | Friends | **Send...**, **Ask them for things**: they say yes or no, and you pay what you offered when it arrives |
 
 Back from a mission: **End the visit**, then page Missions, **Bring everyone home**. For loot: first **Reform caravan** on the world map.
+
+New in 0.6.4: no more rubberbanding on visits. The host's people move smoothly on the guest's screen instead of racing, stopping and jumping. The guest sees everything about a quarter of a second late, so the picture stays smooth. Host and guest both need 0.6.4 for this.
+
+New in 0.6.3: after a reconnect, a crash or loading the game, colonists on a quest site, an ancient complex, a shuttle landing or a mission no longer vanish with the whole map (a RimWorld Together bug).
 
 New in 0.6.2: visits no longer lag. Before, with several guests or a fast computer, everything a visitor saw came later and later.
 
