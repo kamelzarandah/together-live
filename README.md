@@ -41,17 +41,6 @@ Back from a mission: **End the visit**, then page Missions, **Bring everyone hom
 
 Risk and reward (new in 0.4.2): enemies go by how strong a raid on your colony would be now. A harder fight always pays more. Each mission shows what it pays.
 
-## Let Claude play with you
-
-Optional, on Windows, with Claude Desktop or Claude Code.
-
-1. In the game: Options, Mod options, Together Live, tick **Let Claude use this mod**.
-2. Press **Open the folder with 'Connect Claude.cmd'** there and double-click that file.
-3. Quit Claude Desktop fully and start it again (Claude Code: new session).
-4. Ask: "What is going on in my RimWorld game?"
-
-It is off until you switch it on, and the mod only listens on your own computer. What Claude looks up in your game goes to Claude, like anything you type there. You choose if Claude may act or only look. What cannot be undone always asks you first. `AI-GUIDE.md` in the download is the whole manual, written for a bot. Undo: untick the option and double-click `Disconnect Claude.cmd`.
-
 ## Good to know
 
 - A guest's own world stands still during a visit. Nobody can save during a visit; all games save right before and right after it.
