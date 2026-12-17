@@ -4,7 +4,7 @@ Play RimWorld Together side by side: visit each other live, go on missions, call
 
 <a href="https://github.com/kamelzarandah/together-live/releases/latest/download/TogetherLive.zip"><img src="download.svg" width="360" alt="Download the mod (zip)"></a>
 
-**This is a test version (0.6.4). What is new in it has not been tried in the game yet. Expect bugs, and copy your Saves folder before you use it:**
+**This is a test version (0.6.5). What is new in it has not been tried in the game yet. Expect bugs, and copy your Saves folder before you use it:**
 `%USERPROFILE%\AppData\LocalLow\Ludeon Studios\RimWorld by Ludeon Studios\Saves`
 
 ## Install
@@ -29,7 +29,7 @@ Everything is behind the **Together** button at the bottom.
 | Care package | Friends | **Send...**, a box with things and a note, up to 2000 kg. It lands when your friend is in the game |
 | Exchange student | Friends | **Send...**, a colonist to learn. They live there for 3 days and come home with what they learned |
 | Missions with friends | Missions | Choose how hard, **Start**, choose your team. They pack and leave, then are there without the long road. Then **Invite here** |
-| Missions on your own | Missions | **On your own**: six fights for prizes: silver, weapons and armour, implants, rare materials, artifacts, and the gauntlet, where you stop when you dare no more. No other mods needed. Friends who come along: your prize grows by half, and they get one too |
+| Missions on your own | Missions | **On your own**: six fights for prizes: silver, weapons and armour, implants, rare materials, artifacts, and the gauntlet, where you stop when you dare no more. No other mods needed. Friends who come along: your prize grows by half, and they get one too. Below them: all missions with friends, done alone, with fewer enemies and less silver |
 | Call for help | alert at the right | Under attack and friends online: one click asks them all. Their fighters arrive at once, and get silver when the attack is beaten |
 | Lend a colonist | Friends | **Send...**, a colonist to help a friend for 3 days, also when they are away. Comes home with pay |
 | Request board | Server | Ask for things and offer silver; whoever brings them is paid |
@@ -47,6 +47,8 @@ Everything is behind the **Together** button at the bottom.
 | Ask a friend for things | Friends | **Send...**, **Ask them for things**: they say yes or no, and you pay what you offered when it arrives |
 
 Back from a mission: **End the visit**, then page Missions, **Bring everyone home**. For loot: first **Reform caravan** on the world map.
+
+New in 0.6.5: every mission with friends can be done alone. Start it on the tab **On your own**, or press **Do it alone** in a mission that waits for a friend. Only the player who starts the mission needs 0.6.5 for this.
 
 New in 0.6.4: no more rubberbanding on visits. The host's people move smoothly on the guest's screen instead of racing, stopping and jumping. The guest sees everything about a quarter of a second late, so the picture stays smooth. Host and guest both need 0.6.4 for this.
 
